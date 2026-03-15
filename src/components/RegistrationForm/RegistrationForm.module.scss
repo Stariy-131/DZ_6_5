@@ -1,0 +1,61 @@
+.auth_form {
+    width: 300px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    border: solid 1px #ccc;
+    margin: 100px auto;
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    h3 {
+        font-size: 12px;
+        // margin: 10px 0;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background-color: #007bff;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.5s;
+
+        &:hover {
+            background-color: #024b99;
+        }
+    }
+
+    .input_block {
+        height: 82px;
+        display: flex;
+        flex-direction: column;
+
+        .input {
+            padding: 5px;
+            border: solid 1px #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .error_input {
+            border: 1px solid red;
+        }
+
+        .error {
+            color: red;
+            font-size: 12px;
+
+            span {
+                display: block;
+            }
+        }
+    }
+}
